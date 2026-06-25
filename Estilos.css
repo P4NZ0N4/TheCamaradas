@@ -1,0 +1,390 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* HEADER */
+
+header{
+    background: linear-gradient(
+        rgb(220, 15, 15),
+        rgb(252, 250, 250)
+    );
+    color: rgb(0, 0, 0);
+}
+
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1{
+    font-size: 2.2em;
+}
+
+.logo-img{
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* NAV */
+
+nav{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+nav a{
+    background: white;
+    color: #d62828;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+nav a:hover{
+    background: #d62828;
+    color: white;
+}
+
+/* HERO */
+
+#hero{
+    text-align: center;
+    padding: 80px 20px;
+    background:
+    linear-gradient(
+        rgba(255,255,255,0.75),
+        rgba(255,255,255,0.75)
+    ),
+    url("mariscos.jpg");
+    background-size: cover;
+    background-position: center;
+    color: black;
+}
+
+#hero h1{
+    font-size: clamp(1.8rem, 5vw, 3rem);
+    margin-bottom: 30px;
+}
+
+/* BOTONES */
+
+.btn{
+    display: inline-block;
+    padding: 15px 30px;
+    background: #d62828;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover{
+    background: #a61e1e;
+    transform: scale(1.05);
+}
+
+.btn-secundario{
+    background: #000;
+    margin-left: 10px;
+}
+
+.btn-secundario:hover{
+    background: #333;
+}
+
+/* PLATILLOS */
+
+#somos-proya{
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.COMIDA{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.COMIDA div{
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+    width: 330px;
+}
+
+.COMIDA img{
+    width: 300px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(187, 7, 7, 0.5);
+    margin-bottom: 20px;
+}
+
+.COMIDA h2{
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: #a61e1e;
+}
+
+/* DESCRIPCIONES */
+
+.descripcion{
+    display: none;
+    margin: 10px auto;
+    padding: 12px;
+    background: #fff5f5;
+    border-left: 4px solid #d62828;
+    border-radius: 8px;
+    text-align: center;
+    max-width: 300px;
+    line-height: 1.5;
+}
+
+.btn-descripcion{
+    display: block;
+    margin: 10px auto;
+    background: #d62828;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn-descripcion:hover{
+    background: #a61e1e;
+    transform: scale(1.05);
+}
+
+/* MISION, VISION, VALORES */
+
+#objetivos{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+#objetivos .container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.carta{
+    background: white;
+    width: 320px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(217, 6, 6, 0.6);
+}
+
+/* ORDENAR */
+
+#listo-para-ordenar{
+    text-align: center;
+    padding: 80px 20px;
+}
+
+/* PEDIDO */
+
+#pedido{
+    text-align: center;
+}
+
+#pedido select,
+#pedido input{
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+#resultado{
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #d62828;
+}
+
+/* TITULOS */
+
+.titulo-comida{
+    text-align: center;
+    color: #d62828;
+    font-size: 2.2rem;
+    margin: 40px 0 30px 0;
+}
+
+.titulo-postres{
+    text-align: center;
+    color: #d62828;
+    font-size: 2rem;
+    margin: 40px 0 30px 0;
+}
+
+/* SEPARADORES */
+
+.separador,
+.separador-postres{
+    width: 100%;
+    border: none;
+    height: 3px;
+    margin: 40px 0;
+    background: linear-gradient(to right, transparent, #d62828, transparent);
+}
+
+/* EXTRA */
+
+.extra{
+    background: #ca1515;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE CELULARES */
+
+@media (max-width: 768px){
+
+    .container{
+        padding: 10px;
+    }
+
+    header .container{
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    header h1{
+        font-size: 1.4rem;
+        line-height: 1.2;
+    }
+
+    .logo-img{
+        width: 120px;
+    }
+
+    nav{
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    nav a{
+        font-size: 0.8rem;
+        padding: 8px 12px;
+    }
+
+    #hero{
+        padding: 40px 15px;
+    }
+
+    #hero h1{
+        font-size: 1.7rem;
+        line-height: 1.3;
+        margin-bottom: 20px;
+    }
+
+    .btn{
+        display: block;
+        width: 90%;
+        max-width: 260px;
+        margin: 10px auto;
+        text-align: center;
+    }
+
+    .btn-secundario{
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    #somos-proya{
+        padding: 30px 10px;
+    }
+
+    .titulo-comida,
+    .titulo-postres{
+        font-size: 1.4rem;
+        line-height: 1.3;
+        padding: 0 10px;
+    }
+
+    .COMIDA{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .COMIDA div{
+        width: 95%;
+        max-width: 350px;
+    }
+
+    .COMIDA img{
+        width: 100%;
+        height: auto;
+    }
+
+    .COMIDA h2{
+        font-size: 1rem;
+        line-height: 1.3;
+    }
+
+    .descripcion{
+        max-width: 100%;
+        font-size: 0.9rem;
+    }
+
+    #listo-para-ordenar{
+        padding: 40px 10px;
+    }
+
+    #pedido select,
+    #pedido input{
+        width: 100%;
+        max-width: 320px;
+    }
+
+    #objetivos .container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .carta{
+        width: 95%;
+    }
+
+    .extra{
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+}
